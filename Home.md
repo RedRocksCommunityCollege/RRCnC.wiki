@@ -1,0 +1,10 @@
+# Welcome to the RRCnC Wiki!
+
+## What is RRCnC
+description
+
+## Getting started with RRCNC
+* [Parts List](https://github.com/RedRocksCommunityCollege/RRCnC/tree/master/CNC%20Router/Parts%20List)
+* 
+
+
