@@ -5,6 +5,6 @@ description
 
 ## Getting started with RRCNC
 * [Parts List](https://github.com/RedRocksCommunityCollege/RRCnC/tree/master/CNC%20Router/Parts%20List)
-* ![My Unicorn](https://github.com/unicorn.png)
+ ![My Unicorn](https://github.com/unicorn.png)
 
 
